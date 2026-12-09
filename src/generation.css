@@ -1,0 +1,39 @@
+.action-row {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 24px;
+  position: relative;
+  z-index: 3;
+}
+.action-row .refresh-button {
+  width: 100%;
+  margin: 0;
+}
+.generate-button {
+  height: 46px;
+  border: 1px solid rgba(62, 123, 165, .22);
+  border-radius: 999px;
+  background: rgba(255,255,255,.62);
+  color: #557991;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: .18s;
+}
+.generate-button:hover:not(:disabled) { background: rgba(255,255,255,.92); transform: translateY(-1px); }
+.generate-button:disabled { opacity: .55; cursor: wait; }
+.generation-message {
+  margin: 10px 8px 0;
+  text-align: center;
+  color: #66879d;
+  font-size: 9px;
+  line-height: 1.4;
+  position: relative;
+  z-index: 3;
+}

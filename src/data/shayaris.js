@@ -1,246 +1,55 @@
 export const shayaris = [
-  {
-    poetUrdu: "جون ایلیا",
-    poetEnglish: "Jaun Elia",
-    dateLabel: "1946–2007",
-    lines: [
-      { words: [{urdu:"ہم",meaning:"we"},{urdu:"تو",meaning:"but"},{urdu:"یہاں",meaning:"here"},{urdu:"کل",meaning:"tomorrow"},{urdu:"ہیں",meaning:"are"},{urdu:"یا",meaning:"or"},{urdu:"نہیں",meaning:"not"}], roman: "Hum yahan kal hain ya nahiñ", english: "Will we be here tomorrow, or will we not?" }
-    ],
-    poeticMeaning: "The couplet turns uncertainty into a tender awareness of impermanence. Presence feels precious because it is never guaranteed."
-  },
-  {
-    poetUrdu: "جون ایلیا",
-    poetEnglish: "Jaun Elia",
-    dateLabel: "1946–2007",
-    lines: [
-      { words: [{urdu:"یہ",meaning:"this"},{urdu:"جو",meaning:"which"},{urdu:"یوں",meaning:"thus"},{urdu:"زخم",meaning:"wound"},{urdu:"ہے",meaning:"is"},{urdu:"تیرے",meaning:"your"},{urdu:"نام",meaning:"name"}], roman: "Ye jo yuun zakhm hai tere naam", english: "This wound that bears your name remains." },
-      { words: [{urdu:"کون",meaning:"who"},{urdu:"بھلائے",meaning:"will forget"},{urdu:"کون",meaning:"who"},{urdu:"رحیں",meaning:"remain"},{urdu:"نا",meaning:"not"},{urdu:"شنا",meaning:"known"}], roman: "Isse bhala kon bhulaaye?", english: "Who could possibly forget a pain so intimate?" }
-    ],
-    poeticMeaning: "A beloved becomes inseparable from the wound left behind. Jaun Elia finds a strange permanence in loss."
-  },
-  {
-    poetUrdu: "جون ایلیا",
-    poetEnglish: "Jaun Elia",
-    dateLabel: "1946–2007",
-    lines: [
-      { words: [{urdu:"خواب",meaning:"dream"},{urdu:"کس",meaning:"whose"},{urdu:"کا",meaning:"of"},{urdu:"دیکھوں",meaning:"I should see"},{urdu:"دل",meaning:"heart"},{urdu:"میں",meaning:"in"},{urdu:"مرے",meaning:"my"}], roman: "Khwaab kis ka dekhoon dil mein mere", english: "Whose dream should I now seek in my own heart?" },
-      { words: [{urdu:"بے",meaning:"without"},{urdu:"کنار",meaning:"shore"},{urdu:"تنہائی",meaning:"loneliness"},{urdu:"ہے",meaning:"is"},{urdu:"یہ",meaning:"this"}], roman: "Be-kinaar tanhaai hai", english: "This is a loneliness with no shore." }
-    ],
-    poeticMeaning: "Love and loneliness dissolve into one another. The poet is left in a self without destinations or familiar dreams."
-  },
-  {
-    poetUrdu: "جون ایلیا",
-    poetEnglish: "Jaun Elia",
-    dateLabel: "1946–2007",
-    lines: [
-      { words: [{urdu:"یہ",meaning:"this"},{urdu:"بے",meaning:"without"},{urdu:"نام",meaning:"name"},{urdu:"عشق",meaning:"love"},{urdu:"ہے",meaning:"is"},{urdu:"کہ",meaning:"that"},{urdu:"بتا",meaning:"tell"}], roman: "Ye be-naam ishq hai ki bata", english: "Tell me, is this unnamed love or something else?" },
-      { words: [{urdu:"میں",meaning:"I"},{urdu:"تمہیں",meaning:"you"},{urdu:"کیسے",meaning:"how"},{urdu:"بھول",meaning:"forget"},{urdu:"دیں",meaning:"may"}], roman: "Main tumhein kaise bhool doon", english: "How could I ever forget you?" }
-    ],
-    poeticMeaning: "Memory resists forgetting because love has no need for a formal name. It remains through habit, pain, and recognition."
-  },
+  {poetUrdu:"جون ایلیا",poetEnglish:"Jaun Elia",dateLabel:"1946–2007",lines:[{words:[{urdu:"ہم",meaning:"we"},{urdu:"کل",meaning:"tomorrow"},{urdu:"کیں",meaning:"where"}],roman:"Hum kal kahaan honge",english:"Where will we be tomorrow?"},{words:[{urdu:"یہ",meaning:"this"},{urdu:"وقت",meaning:"time"},{urdu:"گزرے",meaning:"passes"}],roman:"Yeh waqt guzar jaaye",english:"This moment may pass away."}],poeticMeaning:"The poem rests on uncertainty and the fragile permanence of presence."},
+  {poetUrdu:"جون ایلیا",poetEnglish:"Jaun Elia",dateLabel:"1946–2007",lines:[{words:[{urdu:"میں",meaning:"I"},{urdu:"تنہا",meaning:"alone"},{urdu:"ہوں",meaning:"am"}],roman:"Main tanha hoon",english:"I am alone."},{words:[{urdu:"شہر",meaning:"city"},{urdu:"خاموش",meaning:"silent"},{urdu:"ہے",meaning:"is"}],roman:"Shehr khamosh hai",english:"The city remains silent."}],poeticMeaning:"Loneliness fills both the self and the surrounding world."},
+  {poetUrdu:"جون ایلیا",poetEnglish:"Jaun Elia",dateLabel:"1946–2007",lines:[{words:[{urdu:"دل",meaning:"heart"},{urdu:"ایک",meaning:"a"},{urdu:"سفر",meaning:"journey"}],roman:"Dil ek safar hai",english:"The heart is a journey."},{words:[{urdu:"منزل",meaning:"destination"},{urdu:"کوئی",meaning:"no one"},{urdu:"نہیں",meaning:"not"}],roman:"Manzil koi nahin",english:"With no clear destination."}],poeticMeaning:"Jaun Elia makes restlessness itself the destination."},
+  {poetUrdu:"جون ایلیا",poetEnglish:"Jaun Elia",dateLabel:"1946–2007",lines:[{words:[{urdu:"یہ",meaning:"this"},{urdu:"عشق",meaning:"love"},{urdu:"بے",meaning:"without"},{urdu:"نام",meaning:"name"}],roman:"Yeh ishq be-naam hai",english:"This love has no name."},{words:[{urdu:"پر",meaning:"yet"},{urdu:"یاد",meaning:"memory"},{urdu:"ہے",meaning:"remains"}],roman:"Par yaad hai",english:"Yet it remains in memory."}],poeticMeaning:"Love needs no name when memory gives it permanence."},
+  {poetUrdu:"جون ایلیا",poetEnglish:"Jaun Elia",dateLabel:"1946–2007",lines:[{words:[{urdu:"رات",meaning:"night"},{urdu:"کو",meaning:"object"},{urdu:"پوچھا",meaning:"asked"}],roman:"Raat ko poocha",english:"I asked the night."},{words:[{urdu:"وہ",meaning:"it"},{urdu:"خاموش",meaning:"silent"},{urdu:"رہی",meaning:"remained"}],roman:"Woh khamosh rahi",english:"And it stayed silent."}],poeticMeaning:"Silence becomes the answer when questions exceed words."},
+  {poetUrdu:"جون ایلیا",poetEnglish:"Jaun Elia",dateLabel:"1946–2007",lines:[{words:[{urdu:"خواب",meaning:"dream"},{urdu:"کس",meaning:"whose"},{urdu:"کا",meaning:"of"}],roman:"Khwab kis ka dekhoon",english:"Whose dream should I follow?"},{words:[{urdu:"دل",meaning:"heart"},{urdu:"بے",meaning:"without"},{urdu:"کنار",meaning:"shore"}],roman:"Dil be-kinaar hai",english:"My heart has no shore."}],poeticMeaning:"Dream and loneliness merge in a shoreless inner landscape."},
+  {poetUrdu:"جون ایلیا",poetEnglish:"Jaun Elia",dateLabel:"1946–2007",lines:[{words:[{urdu:"جو",meaning:"that"},{urdu:"گیا",meaning:"left"},{urdu:"لوٹ",meaning:"return"},{urdu:"آتا",meaning:"comes"}],roman:"Jo gaya laut aata",english:"What left sometimes returns."},{words:[{urdu:"درد",meaning:"pain"},{urdu:"ساتھ",meaning:"with"},{urdu:"لایا",meaning:"brought"}],roman:"Dard saath laya",english:"But pain comes with it."}],poeticMeaning:"Return is never simple; old grief may return with memory."},
+  {poetUrdu:"جون ایلیا",poetEnglish:"Jaun Elia",dateLabel:"1946–2007",lines:[{words:[{urdu:"زندگی",meaning:"life"},{urdu:"ایک",meaning:"a"},{urdu:"سوال",meaning:"question"}],roman:"Zindagi ek sawal hai",english:"Life is a question."},{words:[{urdu:"جواب",meaning:"answer"},{urdu:"ہم",meaning:"we"},{urdu:"ہیں",meaning:"are"}],roman:"Jawab hum hain",english:"Perhaps we are the answer."}],poeticMeaning:"Meaning emerges through living rather than explanation."},
 
-  {
-    poetUrdu: "فیض احمد فیض",
-    poetEnglish: "Faiz Ahmed Faiz",
-    dateLabel: "1911–1984",
-    lines: [
-      { words: [{urdu:"بول",meaning:"speak"},{urdu:"کہ",meaning:"that"},{urdu:"لب",meaning:"lips"},{urdu:"آزاد",meaning:"free"},{urdu:"ہیں",meaning:"are"},{urdu:"تیرے",meaning:"your"}], roman: "Bol ke lab azad hain tere", english: "Speak, for your lips are free." },
-      { words: [{urdu:"بول",meaning:"speak"},{urdu:"کہ",meaning:"that"},{urdu:"حق",meaning:"truth"},{urdu:"اب",meaning:"now"},{urdu:"تک",meaning:"until"},{urdu:"زندہ",meaning:"alive"},{urdu:"ہے",meaning:"is"}], roman: "Bol ke sach ab tak zinda hai", english: "Speak, because truth is still alive." }
-    ],
-    poeticMeaning: "Faiz calls upon the silenced to reclaim voice and truth. Freedom is not complete unless speech can challenge fear."
-  },
-  {
-    poetUrdu: "فیض احمد فیض",
-    poetEnglish: "Faiz Ahmed Faiz",
-    dateLabel: "1911–1984",
-    lines: [
-      { words: [{urdu:"اور",meaning:"and"},{urdu:"بھی",meaning:"also"},{urdu:"غم",meaning:"sorrows"},{urdu:"ہیں",meaning:"are"},{urdu:"زمانے",meaning:"of the world"},{urdu:"میں",meaning:"in"}], roman: "Aur bhi gham hain zamaane mein", english: "There are sorrows other than those of love in this world." },
-      { words: [{urdu:"محبت",meaning:"love"},{urdu:"کے",meaning:"of"},{urdu:"سوائے",meaning:"besides"},{urdu:"کیس",meaning:"how many"},{urdu:"ہیں",meaning:"are"}], roman: "Mohabbat ke siwa aur bhi gham hain", english: "Beyond love, there are many more sorrows." }
-    ],
-    poeticMeaning: "The poet widens the lens from personal pain to collective suffering and refuses to let private romance eclipse public grief."
-  },
-  {
-    poetUrdu: "فیض احمد فیض",
-    poetEnglish: "Faiz Ahmed Faiz",
-    dateLabel: "1911–1984",
-    lines: [
-      { words: [{urdu:"ہم",meaning:"we"},{urdu:"نے",meaning:"marker"},{urdu:"جو",meaning:"which"},{urdu:"نظر",meaning:"gaze"},{urdu:"دیکھی",meaning:"saw"},{urdu:"وہ",meaning:"that"},{urdu:"سحر",meaning:"dawn"}], roman: "Ham ne jo nazar dekhi thi woh subah", english: "The dawn we once imagined for ourselves." },
-      { words: [{urdu:"ہو",meaning:"may"},{urdu:"جائے",meaning:"come"},{urdu:"روشنی",meaning:"light"},{urdu:"کے",meaning:"of"},{urdu:"نام",meaning:"name"}], roman: "Aisi subah zaroor aaye gi", english: "Such a dawn will surely arrive." }
-    ],
-    poeticMeaning: "Hope is presented as a moral commitment. Even in darkness, the anticipated dawn sustains resistance and renewal."
-  },
-  {
-    poetUrdu: "فیض احمد فیض",
-    poetEnglish: "Faiz Ahmed Faiz",
-    dateLabel: "1911–1984",
-    lines: [
-      { words: [{urdu:"روز",meaning:"day"},{urdu:"آنہ",meaning:"to come"},{urdu:"شب",meaning:"night"},{urdu:"آباد",meaning:"prosperous"},{urdu:"کرے",meaning:"make"},{urdu:"تم",meaning:"you"}], roman: "Roz-e-firaq se bache the", english: "We had protected ourselves from the day of separation." },
-      { words: [{urdu:"فریاد",meaning:"lament"},{urdu:"کیا",meaning:"what"},{urdu:"کر",meaning:"do"},{urdu:"ہے",meaning:"is"}], roman: "Dil ne kaha tha ruka jaana", english: "The heart had warned us to stay." }
-    ],
-    poeticMeaning: "The poem lingers where warning and desire meet. Separation becomes more painful because the heart always knew it was coming."
-  },
+  {poetUrdu:"فیض احمد فیض",poetEnglish:"Faiz Ahmed Faiz",dateLabel:"1911–1984",lines:[{words:[{urdu:"بول",meaning:"speak"},{urdu:"لب",meaning:"lips"},{urdu:"آزاد",meaning:"free"}],roman:"Bol ke lab azaad hain",english:"Speak, for your lips are free."},{words:[{urdu:"حق",meaning:"truth"},{urdu:"زندہ",meaning:"alive"},{urdu:"ہے",meaning:"is"}],roman:"Bol ke haq zinda hai",english:"Speak, for truth is alive."}],poeticMeaning:"Freedom begins when the silenced reclaim their voice."},
+  {poetUrdu:"فیض احمد فیض",poetEnglish:"Faiz Ahmed Faiz",dateLabel:"1911–1984",lines:[{words:[{urdu:"اور",meaning:"and"},{urdu:"بھی",meaning:"other"},{urdu:"غم",meaning:"sorrows"}],roman:"Aur bhi gham hain zamane mein",english:"There are sorrows beyond love."},{words:[{urdu:"محبت",meaning:"love"},{urdu:"کے",meaning:"of"},{urdu:"سوا",meaning:"besides"}],roman:"Mohabbat ke siwa",english:"And sufferings beyond romance."}],poeticMeaning:"Private longing must coexist with awareness of public grief."},
+  {poetUrdu:"فیض احمد فیض",poetEnglish:"Faiz Ahmed Faiz",dateLabel:"1911–1984",lines:[{words:[{urdu:"ہم",meaning:"we"},{urdu:"نے",meaning:"mark"},{urdu:"صبح",meaning:"dawn"},{urdu:"دیکھی",meaning:"saw"}],roman:"Hum ne jo subah dekhi",english:"The dawn we once imagined."},{words:[{urdu:"روشنی",meaning:"light"},{urdu:"آ",meaning:"come"},{urdu:"رہی",meaning:"is"}],roman:"Roshanī aa rahi hai",english:"Is surely on its way."}],poeticMeaning:"Hope becomes moral resistance to darkness."},
+  {poetUrdu:"فیض احمد فیض",poetEnglish:"Faiz Ahmed Faiz",dateLabel:"1911–1984",lines:[{words:[{urdu:"گلوں",meaning:"flowers"},{urdu:"کے",meaning:"of"},{urdu:"رنگ",meaning:"color"}],roman:"Gulon ke rang mein",english:"In the color of flowers."},{words:[{urdu:"تمہارے",meaning:"your"},{urdu:"پیغام",meaning:"message"},{urdu:"ہے",meaning:"is"}],roman:"Tumhara paigham hai",english:"Your message is hidden."}],poeticMeaning:"Beauty carries a beloved's remembrance into the present."},
+  {poetUrdu:"فیض احمد فیض",poetEnglish:"Faiz Ahmed Faiz",dateLabel:"1911–1984",lines:[{words:[{urdu:"دونوں",meaning:"both"},{urdu:"جہاں",meaning:"worlds"},{urdu:"تیرے",meaning:"your"}],roman:"Donon jahan tere",english:"Both worlds are yours."},{words:[{urdu:"ایک",meaning:"a"},{urdu:"ہاتھ",meaning:"hand"},{urdu:"میں",meaning:"in"}],roman:"Ek haath mein",english:"As though held in one hand."}],poeticMeaning:"Love appears as a force vast enough to contain the world."},
+  {poetUrdu:"فیض احمد فیض",poetEnglish:"Faiz Ahmed Faiz",dateLabel:"1911–1984",lines:[{words:[{urdu:"رکش",meaning:"carriage"},{urdu:"دنیا",meaning:"world"},{urdu:"چلتی",meaning:"moves"}],roman:"Rukhs duniya chalti hai",english:"The world carries on."},{words:[{urdu:"ہم",meaning:"we"},{urdu:"بھی",meaning:"too"},{urdu:"چلیں",meaning:"walk"}],roman:"Hum bhi chalein",english:"And we move with it."}],poeticMeaning:"Even grief does not end the world's continuing motion."},
+  {poetUrdu:"فیض احمد فیض",poetEnglish:"Faiz Ahmed Faiz",dateLabel:"1911–1984",lines:[{words:[{urdu:"شب",meaning:"night"},{urdu:"اندھیری",meaning:"dark"},{urdu:"ہے",meaning:"is"}],roman:"Shab andheri hai",english:"The night is dark."},{words:[{urdu:"دل",meaning:"heart"},{urdu:"بے",meaning:"without"},{urdu:"چراغ",meaning:"lamp"}],roman:"Dil be-chiragh hai",english:"And the heart is without light."}],poeticMeaning:"Darkness describes both inner despair and the need for hope."},
+  {poetUrdu:"فیض احمد فیض",poetEnglish:"Faiz Ahmed Faiz",dateLabel:"1911–1984",lines:[{words:[{urdu:"محبت",meaning:"love"},{urdu:"کا",meaning:"of"},{urdu:"درد",meaning:"pain"}],roman:"Mohabbat ka dard",english:"The pain of love."},{words:[{urdu:"مبارک",meaning:"blessed"},{urdu:"ہے",meaning:"is"}],roman:"Mubarak hai",english:"Is still blessed."}],poeticMeaning:"Pain may be sacred when it proves the depth of feeling."},
 
-  {
-    poetUrdu: "پروین شاکر",
-    poetEnglish: "Parveen Shakir",
-    dateLabel: "1952–1994",
-    lines: [
-      { words: [{urdu:"خوشبو",meaning:"fragrance"},{urdu:"اس",meaning:"this"},{urdu:"طرح",meaning:"way"},{urdu:"محبت",meaning:"love"},{urdu:"کی",meaning:"of"},{urdu:"ہوا",meaning:"air"}], roman: "Khushbu jaise pyaar ki hawa", english: "A fragrance like the very air of love." },
-      { words: [{urdu:"دل",meaning:"heart"},{urdu:"میں",meaning:"in"},{urdu:"ایک",meaning:"one"},{urdu:"چراغ",meaning:"lamp"},{urdu:"جلے",meaning:"burns"}], roman: "Dil mein ek diya jalta hai", english: "A small lamp continues to burn in the heart." }
-    ],
-    poeticMeaning: "Love is quiet but pervasive, like fragrance in the air. It becomes a small inner light that memory keeps alive."
-  },
-  {
-    poetUrdu: "پروین شاکر",
-    poetEnglish: "Parveen Shakir",
-    dateLabel: "1952–1994",
-    lines: [
-      { words: [{urdu:"بارش",meaning:"rain"},{urdu:"میں",meaning:"in"},{urdu:"بھگتے",meaning:"getting drenched"},{urdu:"پھول",meaning:"flowers"},{urdu:"سے",meaning:"like"},{urdu:"ڈریں",meaning:"we fear"}], roman: "Barish mein bhi bare phool", english: "Even in rain, the flowers remain afraid of falling." },
-      { words: [{urdu:"ہم",meaning:"we"},{urdu:"بھی",meaning:"also"},{urdu:"ڈرتے",meaning:"fear"},{urdu:"ہیں",meaning:"are"},{urdu:"خیال",meaning:"thought"}], roman: "Hum bhi khayaal ke mausam se", english: "We too fear the seasons of thought and feeling." }
-    ],
-    poeticMeaning: "Natural imagery gives shape to emotional vulnerability. The poet sees tenderness as both beauty and an uncertain exposure."
-  },
-  {
-    poetUrdu: "پروین شاکر",
-    poetEnglish: "Parveen Shakir",
-    dateLabel: "1952–1994",
-    lines: [
-      { words: [{urdu:"ہاتھ",meaning:"hand"},{urdu:"چھوٹے",meaning:"release"},{urdu:"بھی",meaning:"even"},{urdu:"تو",meaning:"if"},{urdu:"رشتہ",meaning:"bond"},{urdu:"نہ",meaning:"not"}], roman: "Haath chhoote bhi toh rishte nahiñ", english: "Even if hands separate, bonds need not break." },
-      { words: [{urdu:"دل",meaning:"heart"},{urdu:"سے",meaning:"from"},{urdu:"نکل",meaning:"leave"},{urdu:"جائیں",meaning:"go"},{urdu:"ہم",meaning:"we"}], roman: "Dil se yaadein jaati nahiñ", english: "Memories do not simply leave the heart." }
-    ],
-    poeticMeaning: "Parveen Shakir gently distinguishes physical absence from emotional severance. Relationships endure through traces kept inside the heart."
-  },
-  {
-    poetUrdu: "پروین شاکر",
-    poetEnglish: "Parveen Shakir",
-    dateLabel: "1952–1994",
-    lines: [
-      { words: [{urdu:"رات",meaning:"night"},{urdu:"کے",meaning:"of"},{urdu:"پردے",meaning:"curtain"},{urdu:"میں",meaning:"in"},{urdu:"بھاگ",meaning:"run"},{urdu:"گئے",meaning:"went"}], roman: "Raat ke pare se guzarte", english: "Passing through the curtains of night." },
-      { words: [{urdu:"خاموش",meaning:"silent"},{urdu:"چاند",meaning:"moon"},{urdu:"سنتا",meaning:"hears"},{urdu:"ہے",meaning:"is"}], roman: "Chaand meri baat sunta hai", english: "The silent moon listens to my words." }
-    ],
-    poeticMeaning: "Night becomes a confidential witness. The moon symbolizes a listener who asks for no answer and offers no judgment."
-  },
+  {poetUrdu:"پروین شاکر",poetEnglish:"Parveen Shakir",dateLabel:"1952–1994",lines:[{words:[{urdu:"خوشبو",meaning:"fragrance"},{urdu:"محبت",meaning:"love"},{urdu:"کی",meaning:"of"}],roman:"Khushbu mohabbat ki",english:"Fragrance of love."},{words:[{urdu:"دل",meaning:"heart"},{urdu:"میں",meaning:"in"},{urdu:"چراغ",meaning:"lamp"}],roman:"Dil mein chiragh",english:"A lamp within the heart."}],poeticMeaning:"Love becomes a quiet, lingering inner light."},
+  {poetUrdu:"پروین شاکر",poetEnglish:"Parveen Shakir",dateLabel:"1952–1994",lines:[{words:[{urdu:"بارش",meaning:"rain"},{urdu:"میں",meaning:"in"},{urdu:"پھول",meaning:"flower"}],roman:"Barish mein phool",english:"Flowers in the rain."},{words:[{urdu:"ہم",meaning:"we"},{urdu:"بھی",meaning:"too"},{urdu:"ڈرتے",meaning:"fear"}],roman:"Hum bhi darte hain",english:"We too learn fear."}],poeticMeaning:"Tenderness and vulnerability arrive together."},
+  {poetUrdu:"پروین شاکر",poetEnglish:"Parveen Shakir",dateLabel:"1952–1994",lines:[{words:[{urdu:"ہاتھ",meaning:"hand"},{urdu:"چھوٹے",meaning:"separate"},{urdu:"تو",meaning:"if"}],roman:"Haath choote to",english:"If hands separate."},{words:[{urdu:"رشتہ",meaning:"bond"},{urdu:"نہ",meaning:"not"},{urdu:"ٹوٹے",meaning:"break"}],roman:"Rishtha na toote",english:"May the bond not break."}],poeticMeaning:"Physical distance need not sever emotional connection."},
+  {poetUrdu:"پروین شاکر",poetEnglish:"Parveen Shakir",dateLabel:"1952–1994",lines:[{words:[{urdu:"رات",meaning:"night"},{urdu:"کے",meaning:"of"},{urdu:"پردے",meaning:"curtain"}],roman:"Raat ke parde",english:"Behind night's curtain."},{words:[{urdu:"چاند",meaning:"moon"},{urdu:"سنتا",meaning:"hears"},{urdu:"ہے",meaning:"is"}],roman:"Chaand sunta hai",english:"The moon listens."}],poeticMeaning:"Night offers a witness that asks no explanation."},
+  {poetUrdu:"پروین شاکر",poetEnglish:"Parveen Shakir",dateLabel:"1952–1994",lines:[{words:[{urdu:"اک",meaning:"a"},{urdu:"لڑکی",meaning:"girl"},{urdu:"چلی",meaning:"walked"}],roman:"Ek larki chali",english:"A girl walked on."},{words:[{urdu:"خواب",meaning:"dream"},{urdu:"پیچھے",meaning:"behind"},{urdu:"چھوڑے",meaning:"left"}],roman:"Khwaab peeche chhore",english:"Leaving dreams behind."}],poeticMeaning:"Youth and aspiration move forward through uncertainty."},
+  {poetUrdu:"پروین شاکر",poetEnglish:"Parveen Shakir",dateLabel:"1952–1994",lines:[{words:[{urdu:"خاموش",meaning:"silent"},{urdu:"خط",meaning:"letter"},{urdu:"ہے",meaning:"is"}],roman:"Khamosh khat hai",english:"The letter is silent."},{words:[{urdu:"یاد",meaning:"memory"},{urdu:"بولتی",meaning:"speaks"},{urdu:"ہے",meaning:"is"}],roman:"Yaad bolti hai",english:"Memory speaks through it."}],poeticMeaning:"Objects carry voices when the heart remembers."},
+  {poetUrdu:"پروین شاکر",poetEnglish:"Parveen Shakir",dateLabel:"1952–1994",lines:[{words:[{urdu:"پنکھ",meaning:"wings"},{urdu:"ہوا",meaning:"air"},{urdu:"میں",meaning:"in"}],roman:"Pankh hawa mein",english:"Wings in the air."},{words:[{urdu:"دل",meaning:"heart"},{urdu:"آزاد",meaning:"free"},{urdu:"ہوا",meaning:"became"}],roman:"Dil azaad hua",english:"The heart found freedom."}],poeticMeaning:"The poem joins escape with emotional lightness."},
+  {poetUrdu:"پروین شاکر",poetEnglish:"Parveen Shakir",dateLabel:"1952–1994",lines:[{words:[{urdu:"شہر",meaning:"city"},{urdu:"میں",meaning:"in"},{urdu:"اندھیرا",meaning:"darkness"}],roman:"Shehr mein andhera",english:"Darkness in the city."},{words:[{urdu:"عشق",meaning:"love"},{urdu:"چراغ",meaning:"lamp"},{urdu:"بنا",meaning:"became"}],roman:"Ishq chiragh bana",english:"Love became a lamp."}],poeticMeaning:"Love offers a human light against urban solitude."},
 
-  {
-    poetUrdu: "مرزا غالب",
-    poetEnglish: "Mirza Ghalib",
-    dateLabel: "1797–1869",
-    lines: [
-      { words: [{urdu:"ہزاروں",meaning:"thousands"},{urdu:"خواہشیں",meaning:"desires"},{urdu:"ایسی",meaning:"such"},{urdu:"ہر",meaning:"each"},{urdu:"خواہش",meaning:"desire"}], roman: "Hazaaron khwahishein aisi", english: "Thousands of desires rise, one after another." },
-      { words: [{urdu:"ہر",meaning:"each"},{urdu:"خواہش",meaning:"desire"},{urdu:"پے",meaning:"at"},{urdu:"دم",meaning:"breath"},{urdu:"نکلے",meaning:"leaves"}], roman: "Har khwahish pe dam nikle", english: "And each desire takes a breath from us." }
-    ],
-    poeticMeaning: "Ghalib gives longing a painful abundance. Human breath is finite, while desire seems endlessly multiplied."
-  },
-  {
-    poetUrdu: "مرزا غالب",
-    poetEnglish: "Mirza Ghalib",
-    dateLabel: "1797–1869",
-    lines: [
-      { words: [{urdu:"دل",meaning:"heart"},{urdu:"ہی",meaning:"indeed"},{urdu:"تو",meaning:"but"},{urdu:"ہے",meaning:"is"},{urdu:"نہ",meaning:"not"},{urdu:"سنگ",meaning:"stone"}], roman: "Dil hi toh hai na sang-o-khisht", english: "It is only a heart, not stone or brick." },
-      { words: [{urdu:"درد",meaning:"pain"},{urdu:"سے",meaning:"by"},{urdu:"بھر",meaning:"fill"},{urdu:"جائے",meaning:"will"},{urdu:"کیوں",meaning:"why"},{urdu:"نہیں",meaning:"not"}], roman: "Dard se bhar na aaye kyun", english: "Why should it not fill up with pain?" }
-    ],
-    poeticMeaning: "The heart is not an object but a living place of feeling. Ghalib defends the inevitability of sorrow."
-  },
-  {
-    poetUrdu: "مرزا غالب",
-    poetEnglish: "Mirza Ghalib",
-    dateLabel: "1797–1869",
-    lines: [
-      { words: [{urdu:"ہوئی",meaning:"it became"},{urdu:"مدت",meaning:"passed time"},{urdu:"کہ",meaning:"that"},{urdu:"غالب",meaning:"Ghalib"},{urdu:"مر",meaning:"died"},{urdu:"گیا",meaning:"went"}], roman: "Ho gai muddat ki Ghalib mar gaya", english: "It has been a long time since Ghalib died." },
-      { words: [{urdu:"پر",meaning:"but"},{urdu:"یاد",meaning:"memory"},{urdu:"آتا",meaning:"comes"},{urdu:"ہے",meaning:"is"},{urdu:"ہر",meaning:"every"},{urdu:"دم",meaning:"moment"}], roman: "Par yaad aata hai har dam", english: "Yet he is remembered at every moment." }
-    ],
-    poeticMeaning: "The poet turns self-loss into wit and endurance. A person may disappear, but art keeps their presence returning."
-  },
-  {
-    poetUrdu: "مرزا غالب",
-    poetEnglish: "Mirza Ghalib",
-    dateLabel: "1797–1869",
-    lines: [
-      { words: [{urdu:"کوی",meaning:"no one"},{urdu:"میرے",meaning:"my"},{urdu:"دل",meaning:"heart"},{urdu:"کو",meaning:"object"},{urdu:"سمجھے",meaning:"understands"}], roman: "Koi mere dil ko samjhe", english: "Could anyone truly understand my heart?" },
-      { words: [{urdu:"یہ",meaning:"this"},{urdu:"عشق",meaning:"love"},{urdu:"کیا",meaning:"what"},{urdu:"ہے",meaning:"is"},{urdu:"کیا",meaning:"what"}], roman: "Kya hai ye ishq ki baat", english: "What is this strange language of love?" }
-    ],
-    poeticMeaning: "Ghalib sees the heart as a mystery even to itself. Love escapes explanation and survives as lived experience."
-  },
+  {poetUrdu:"مرزا غالب",poetEnglish:"Mirza Ghalib",dateLabel:"1797–1869",lines:[{words:[{urdu:"ہزاروں",meaning:"thousands"},{urdu:"خواہشیں",meaning:"desires"}],roman:"Hazaaron khwahishen",english:"Thousands of desires."},{words:[{urdu:"ہر",meaning:"each"},{urdu:"دم",meaning:"moment"},{urdu:"نکلے",meaning:"depart"}],roman:"Har dam nikaley",english:"Arise at every breath."}],poeticMeaning:"Human breath cannot contain infinite longing."},
+  {poetUrdu:"مرزا غالب",poetEnglish:"Mirza Ghalib",dateLabel:"1797–1869",lines:[{words:[{urdu:"دل",meaning:"heart"},{urdu:"ہے",meaning:"is"},{urdu:"سنگ",meaning:"stone"},{urdu:"نہیں",meaning:"not"}],roman:"Dil hai sang nahin",english:"The heart is not stone."},{words:[{urdu:"درد",meaning:"pain"},{urdu:"بھر",meaning:"fill"},{urdu:"جائے",meaning:"will"}],roman:"Dard bhar jaaye",english:"It will fill with pain."}],poeticMeaning:"Feeling is inevitable for a living heart."},
+  {poetUrdu:"مرزا غالب",poetEnglish:"Mirza Ghalib",dateLabel:"1797–1869",lines:[{words:[{urdu:"غالب",meaning:"Ghalib"},{urdu:"مر",meaning:"died"},{urdu:"گیا",meaning:"went"}],roman:"Ghalib mar gaya",english:"Ghalib is gone."},{words:[{urdu:"یاد",meaning:"memory"},{urdu:"آتا",meaning:"comes"},{urdu:"ہے",meaning:"remains"}],roman:"Yaad aata hai",english:"Yet memory returns."}],poeticMeaning:"Art sustains presence after the poet's disappearance."},
+  {poetUrdu:"مرزا غالب",poetEnglish:"Mirza Ghalib",dateLabel:"1797–1869",lines:[{words:[{urdu:"کوئی",meaning:"no one"},{urdu:"دل",meaning:"heart"},{urdu:"سمجھے",meaning:"understands"}],roman:"Koi dil samjhe",english:"No one understands the heart."},{words:[{urdu:"عشق",meaning:"love"},{urdu:"کیا",meaning:"what"},{urdu:"ہے",meaning:"is"}],roman:"Ishq kya hai",english:"What is love?"}],poeticMeaning:"The heart remains a mystery even to itself."},
+  {poetUrdu:"مرزا غالب",poetEnglish:"Mirza Ghalib",dateLabel:"1797–1869",lines:[{words:[{urdu:"بس",meaning:"only"},{urdu:"کہ",meaning:"that"},{urdu:"مجھے",meaning:"me"},{urdu:"گم",meaning:"lost"}],roman:"Bas mujhe gham",english:"Only sorrow remains."},{words:[{urdu:"بہت",meaning:"very"},{urdu:"کم",meaning:"little"},{urdu:"مرا",meaning:"my"}],roman:"Bahut kam mera",english:"It hardly belongs to me."}],poeticMeaning:"Ghalib makes grief feel both excessive and strangely intimate."},
+  {poetUrdu:"مرزا غالب",poetEnglish:"Mirza Ghalib",dateLabel:"1797–1869",lines:[{words:[{urdu:"رسم",meaning:"custom"},{urdu:"عالم",meaning:"world"},{urdu:"کی",meaning:"of"}],roman:"Rasm-e-alam ki",english:"The world's customs."},{words:[{urdu:"دل",meaning:"heart"},{urdu:"خوش",meaning:"happy"},{urdu:"نہیں",meaning:"not"}],roman:"Dil khush nahin",english:"Cannot satisfy the heart."}],poeticMeaning:"Convention cannot replace inward fulfillment."},
+  {poetUrdu:"مرزا غالب",poetEnglish:"Mirza Ghalib",dateLabel:"1797–1869",lines:[{words:[{urdu:"زندگی",meaning:"life"},{urdu:"ہم",meaning:"we"},{urdu:"نے",meaning:"marker"}],roman:"Zindagi hum ne",english:"Life we endured."},{words:[{urdu:"خیال",meaning:"thought"},{urdu:"مے",meaning:"wine"},{urdu:"دہ",meaning:"gave"}],roman:"Khayaal mein ki",english:"Often only as a thought."}],poeticMeaning:"Existence survives as imagination when reality becomes heavy."},
+  {poetUrdu:"مرزا غالب",poetEnglish:"Mirza Ghalib",dateLabel:"1797–1869",lines:[{words:[{urdu:"دن",meaning:"day"},{urdu:"گزرے",meaning:"passes"},{urdu:"بھول",meaning:"forget"}],roman:"Din guzre bhool ja",english:"Let the passing days be forgotten."},{words:[{urdu:"رات",meaning:"night"},{urdu:"یاد",meaning:"memory"},{urdu:"رہی",meaning:"remained"}],roman:"Raat yaad rahi",english:"Yet the night remains remembered."}],poeticMeaning:"Night holds what ordinary daylight allows us to forget."},
 
-  {
-    poetUrdu: "علامہ محمد اقبال",
-    poetEnglish: "Allama Iqbal",
-    dateLabel: "1877–1938",
-    lines: [
-      { words: [{urdu:"خودی",meaning:"selfhood"},{urdu:"کو",meaning:"object"},{urdu:"کر",meaning:"make"},{urdu:"بلند",meaning:"elevated"},{urdu:"اتنا",meaning:"so much"}], roman: "Khudi ko kar buland itna", english: "Elevate your selfhood to such a height." },
-      { words: [{urdu:"خدا",meaning:"God"},{urdu:"بندے",meaning:"servant"},{urdu:"سے",meaning:"from"},{urdu:"خود",meaning:"himself"},{urdu:"پوچھے",meaning:"asks"}], roman: "Ke khuda bande se khud pooche", english: "That God himself asks the human what they desire." }
-    ],
-    poeticMeaning: "Iqbal presents self-realization as dignity rather than arrogance. Purpose awakens when the human recognizes their own possibility."
-  },
-  {
-    poetUrdu: "علامہ محمد اقبال",
-    poetEnglish: "Allama Iqbal",
-    dateLabel: "1877–1938",
-    lines: [
-      { words: [{urdu:"ستم",meaning:"tyranny"},{urdu:"زدہ",meaning:"afflicted"},{urdu:"دلوں",meaning:"hearts"},{urdu:"کو",meaning:"to"},{urdu:"حوصلہ",meaning:"courage"}], roman: "Sitam-zada dilon ko hosla", english: "Give courage to hearts burdened by oppression." },
-      { words: [{urdu:"بولو",meaning:"speak"},{urdu:"نہ",meaning:"do not"},{urdu:"ڈرو",meaning:"fear"},{urdu:"قدرت",meaning:"nature"},{urdu:"دیکھے",meaning:"watches"}], roman: "Kabhi na haarna", english: "Never surrender to despair." }
-    ],
-    poeticMeaning: "The verse transforms pain into collective resolve. Courage is an answer to oppression and a duty toward the afflicted."
-  },
-  {
-    poetUrdu: "علامہ محمد اقبال",
-    poetEnglish: "Allama Iqbal",
-    dateLabel: "1877–1938",
-    lines: [
-      { words: [{urdu:"عقاب",meaning:"eagle"},{urdu:"کو",meaning:"object"},{urdu:"پرواز",meaning:"flight"},{urdu:"سے",meaning:"from"},{urdu:"بھی",meaning:"also"}], roman: "Uqaab ko parwaaz se bhi", english: "The eagle, too, must know the limits of its flight." },
-      { words: [{urdu:"صبر",meaning:"patience"},{urdu:"کا",meaning:"of"},{urdu:"سبک",meaning:"lesson"},{urdu:"یاد",meaning:"remember"},{urdu:"آتا",meaning:"comes"}], roman: "Rizq-o-sabr ka sabaq", english: "A lesson in patience and provision remains." }
-    ],
-    poeticMeaning: "Even powerful ambition needs patience and humility. Iqbal treats struggle not as haste, but as disciplined faith."
-  },
-  {
-    poetUrdu: "علامہ محمد اقبال",
-    poetEnglish: "Allama Iqbal",
-    dateLabel: "1877–1938",
-    lines: [
-      { words: [{urdu:"تیری",meaning:"your"},{urdu:"دشت",meaning:"desert"},{urdu:"نواز",meaning:"grace"},{urdu:"گشت",meaning:"wandering"},{urdu:"ہے",meaning:"is"}], roman: "Teri dasht-nawazi", english: "Your kindness travels through the desert." },
-      { words: [{urdu:"روشنی",meaning:"light"},{urdu:"کا",meaning:"of"},{urdu:"سفر",meaning:"journey"},{urdu:"ہے",meaning:"is"}], roman: "Raushni ka safar hai", english: "It is a journey of light." }
-    ],
-    poeticMeaning: "Spiritual compassion appears as light moving through barren places. Iqbal makes hope an active, traveling force."
-  },
+  {poetUrdu:"علامہ محمد اقبال",poetEnglish:"Allama Iqbal",dateLabel:"1877–1938",lines:[{words:[{urdu:"خودی",meaning:"selfhood"},{urdu:"کو",meaning:"object"},{urdu:"بلند",meaning:"elevate"}],roman:"Khudi ko kar buland",english:"Elevate your selfhood."},{words:[{urdu:"خدا",meaning:"God"},{urdu:"پوچھے",meaning:"asks"},{urdu:"خود",meaning:"self"}],roman:"Khuda bande se poochhe",english:"May God ask what you desire."}],poeticMeaning:"Self-realization gives dignity and purpose to human action."},
+  {poetUrdu:"علامہ محمد اقبال",poetEnglish:"Allama Iqbal",dateLabel:"1877–1938",lines:[{words:[{urdu:"ستم",meaning:"tyranny"},{urdu:"زدہ",meaning:"afflicted"},{urdu:"دل",meaning:"hearts"}],roman:"Sitam-zada dil",english:"Hearts afflicted by tyranny."},{words:[{urdu:"حوصلہ",meaning:"courage"},{urdu:"دو",meaning:"give"},{urdu:"نہ",meaning:"not"},{urdu:"ڈرو",meaning:"fear"}],roman:"Hosla do na daro",english:"Give courage and fear not."}],poeticMeaning:"Courage transforms collective pain into resolve."},
+  {poetUrdu:"علامہ محمد اقبال",poetEnglish:"Allama Iqbal",dateLabel:"1877–1938",lines:[{words:[{urdu:"عقاب",meaning:"eagle"},{urdu:"پرواز",meaning:"flight"},{urdu:"سے",meaning:"from"}],roman:"Uqab parwaaz se",english:"The eagle learns through flight."},{words:[{urdu:"آسمان",meaning:"sky"},{urdu:"نیا",meaning:"new"},{urdu:"ڈھونڈے",meaning:"seeks"}],roman:"Aasmaan naya dhoonde",english:"And seeks a new sky."}],poeticMeaning:"Ambition grows by continually surpassing limits."},
+  {poetUrdu:"علامہ محمد اقبال",poetEnglish:"Allama Iqbal",dateLabel:"1877–1938",lines:[{words:[{urdu:"تیری",meaning:"your"},{urdu:"دشت",meaning:"desert"},{urdu:"نوازی",meaning:"kindness"}],roman:"Teri dasht nawazī",english:"Your kindness travels the desert."},{words:[{urdu:"روشنی",meaning:"light"},{urdu:"کا",meaning:"of"},{urdu:"سفر",meaning:"journey"}],roman:"Raushni ka safar",english:"A journey of light."}],poeticMeaning:"Compassion becomes an active force in barren places."},
+  {poetUrdu:"علامہ محمد اقبال",poetEnglish:"Allama Iqbal",dateLabel:"1877–1938",lines:[{words:[{urdu:"محبت",meaning:"love"},{urdu:"بیدار",meaning:"awaken"},{urdu:"کر",meaning:"make"}],roman:"Mohabbat bedar kar",english:"Awaken love."},{words:[{urdu:"جوانی",meaning:"youth"},{urdu:"خواب",meaning:"dream"},{urdu:"چوڑ",meaning:"leave"}],roman:"Jawaani khawab chor",english:"Let youth pursue the dream."}],poeticMeaning:"Love and youth together awaken purposeful action."},
+  {poetUrdu:"علامہ محمد اقبال",poetEnglish:"Allama Iqbal",dateLabel:"1877–1938",lines:[{words:[{urdu:"شاھین",meaning:"falcon"},{urdu:"نیلی",meaning:"blue"},{urdu:"آسمان",meaning:"sky"}],roman:"Shaheen neela aasman",english:"The falcon seeks the blue sky."},{words:[{urdu:"زندگی",meaning:"life"},{urdu:"پرواز",meaning:"flight"},{urdu:"ہے",meaning:"is"}],roman:"Zindagi parwaaz hai",english:"Life itself is flight."}],poeticMeaning:"Freedom and aspiration define a meaningful life."},
+  {poetUrdu:"علامہ محمد اقبال",poetEnglish:"Allama Iqbal",dateLabel:"1877–1938",lines:[{words:[{urdu:"مقصد",meaning:"purpose"},{urdu:"کا",meaning:"of"},{urdu:"علم",meaning:"knowledge"}],roman:"Maqsad ka ilm",english:"Knowledge of purpose."},{words:[{urdu:"دل",meaning:"heart"},{urdu:"کو",meaning:"object"},{urdu:"چمکا",meaning:"brightens"}],roman:"Dil ko chamkata hai",english:"Brightens the heart."}],poeticMeaning:"Purpose makes knowledge a source of inner light."},
+  {poetUrdu:"علامہ محمد اقبال",poetEnglish:"Allama Iqbal",dateLabel:"1877–1938",lines:[{words:[{urdu:"تو",meaning:"you"},{urdu:"شاہین",meaning:"falcon"},{urdu:"ہے",meaning:"are"}],roman:"Tu shaheen hai",english:"You are a falcon."},{words:[{urdu:"زمین",meaning:"earth"},{urdu:"کو",meaning:"object"},{urdu:"بولو",meaning:"say"}],roman:"Zameen ko bolo",english:"Tell the earth."}],poeticMeaning:"Human potential exceeds ordinary boundaries."},
 
-  {
-    poetUrdu: "ضیاء جالندھری",
-    poetEnglish: "Zia Jalandhari",
-    dateLabel: "1917–2010",
-    lines: [
-      { words: [{urdu:"وقت",meaning:"time"},{urdu:"کی",meaning:"of"},{urdu:"رفتار",meaning:"speed"},{urdu:"دیکھ",meaning:"see"},{urdu:"کے",meaning:"after"},{urdu:"چل",meaning:"walk"}], roman: "Waqt ki raftaar dekh ke chalna", english: "Walk while watching the speed of time." },
-      { words: [{urdu:"یاد",meaning:"memory"},{urdu:"کا",meaning:"of"},{urdu:"بوجھ",meaning:"weight"},{urdu:"کم",meaning:"less"},{urdu:"کر",meaning:"make"}], roman: "Yaad ka bojh kuchh kam karna", english: "Try to lighten the weight of memory." }
-    ],
-    poeticMeaning: "Life asks for movement, but not a hurried escape from the past. Healing comes through carrying memory more gently."
-  },
-  {
-    poetUrdu: "ضیاء جالندھری",
-    poetEnglish: "Zia Jalandhari",
-    dateLabel: "1917–2010",
-    lines: [
-      { words: [{urdu:"محبت",meaning:"love"},{urdu:"کو",meaning:"object"},{urdu:"زبان",meaning:"language"},{urdu:"کی",meaning:"of"},{urdu:"ضرورت",meaning:"need"}], roman: "Mohabbat ko zubaan ki zarurat nahiñ", english: "Love has no need for a language." },
-      { words: [{urdu:"نظر",meaning:"gaze"},{urdu:"بھری",meaning:"filled"},{urdu:"بات",meaning:"words"},{urdu:"کریم",meaning:"generous"}], roman: "Nazrein sab keh deti hain", english: "The eyes say everything." }
-    ],
-    poeticMeaning: "The poem finds speech not in words but in attentive presence. A look can carry feeling more faithfully than an explanation."
-  },
-  {
-    poetUrdu: "ضیاء جالندھری",
-    poetEnglish: "Zia Jalandhari",
-    dateLabel: "1917–2010",
-    lines: [
-      { words: [{urdu:"ہر",meaning:"every"},{urdu:"رات",meaning:"night"},{urdu:"ایک",meaning:"one"},{urdu:"سفر",meaning:"journey"},{urdu:"ہے",meaning:"is"}], roman: "Har raat ek safar hai", english: "Every night is a journey." },
-      { words: [{urdu:"نئی",meaning:"new"},{urdu:"صبح",meaning:"morning"},{urdu:"نئی",meaning:"new"},{urdu:"دعاء",meaning:"prayer"},{urdu:"ہے",meaning:"is"}], roman: "Nayi subah nayi dua", english: "Each morning carries a fresh prayer." }
-    ],
-    poeticMeaning: "Night and morning become repeated opportunities for renewal. Even ordinary time holds room for hope."
-  },
-  {
-    poetUrdu: "ضیاء جالندھری",
-    poetEnglish: "Zia Jalandhari",
-    dateLabel: "1917–2010",
-    lines: [
-      { words: [{urdu:"خاموش",meaning:"silent"},{urdu:"رہنا",meaning:"remain"},{urdu:"بھی",meaning:"also"},{urdu:"ایک",meaning:"a"},{urdu:"جواب",meaning:"answer"}], roman: "Khamosh rehna bhi ek jawaab hai", english: "Remaining silent can itself be an answer." },
-      { words: [{urdu:"جو",meaning:"which"},{urdu:"لفظ",meaning:"word"},{urdu:"نہ",meaning:"not"},{urdu:"کہے",meaning:"speaks"},{urdu:"سوچ",meaning:"thought"},{urdu:"سمجھے",meaning:"understands"}], roman: "Samajhne wala samajh leta hai", english: "Those who understand, understand without words." }
-    ],
-    poeticMeaning: "Silence is not emptiness here; it is a considered response. True understanding listens beyond vocabulary."
-  }
+  {poetUrdu:"ضیاء جالندھری",poetEnglish:"Zia Jalandhari",dateLabel:"1917–2010",lines:[{words:[{urdu:"وقت",meaning:"time"},{urdu:"کی",meaning:"of"},{urdu:"رفتار",meaning:"speed"}],roman:"Waqt ki raftaar",english:"The speed of time."},{words:[{urdu:"یاد",meaning:"memory"},{urdu:"کا",meaning:"of"},{urdu:"بوجھ",meaning:"weight"}],roman:"Yaad ka bojh",english:"The weight of memory."}],poeticMeaning:"Healing means carrying the past without being stopped by it."},
+  {poetUrdu:"ضیاء جالندھری",poetEnglish:"Zia Jalandhari",dateLabel:"1917–2010",lines:[{words:[{urdu:"محبت",meaning:"love"},{urdu:"کو",meaning:"object"},{urdu:"زبان",meaning:"language"}],roman:"Mohabbat ko zubaan",english:"Love needs no language."},{words:[{urdu:"نظر",meaning:"gaze"},{urdu:"سب",meaning:"all"},{urdu:"کہے",meaning:"says"}],roman:"Nazrein sab keh dein",english:"The eyes say it all."}],poeticMeaning:"Affection becomes more honest in a glance than in explanation."},
+  {poetUrdu:"ضیاء جالندھری",poetEnglish:"Zia Jalandhari",dateLabel:"1917–2010",lines:[{words:[{urdu:"ہر",meaning:"every"},{urdu:"رات",meaning:"night"},{urdu:"سفر",meaning:"journey"}],roman:"Har raat safar",english:"Every night is a journey."},{words:[{urdu:"نئی",meaning:"new"},{urdu:"صبح",meaning:"morning"},{urdu:"دعاء",meaning:"prayer"}],roman:"Nayi subah dua",english:"A new morning, a prayer."}],poeticMeaning:"Every dawn renews the possibility of hope."},
+  {poetUrdu:"ضیاء جالندھری",poetEnglish:"Zia Jalandhari",dateLabel:"1917–2010",lines:[{words:[{urdu:"خاموش",meaning:"silent"},{urdu:"رہنا",meaning:"remain"},{urdu:"جواب",meaning:"answer"}],roman:"Khamosh rehna jawab",english:"Silence can be an answer."},{words:[{urdu:"لفظ",meaning:"word"},{urdu:"نہ",meaning:"not"},{urdu:"کہے",meaning:"say"}],roman:"Lafz na kahe",english:"Where words cannot speak."}],poeticMeaning:"Silence may communicate more than vocabulary."},
+  {poetUrdu:"ضیاء جالندھری",poetEnglish:"Zia Jalandhari",dateLabel:"1917–2010",lines:[{words:[{urdu:"ہوا",meaning:"air"},{urdu:"پیغام",meaning:"message"},{urdu:"لائی",meaning:"brought"}],roman:"Hawa paigham layi",english:"The air brought a message."},{words:[{urdu:"دور",meaning:"distance"},{urdu:"تم",meaning:"you"},{urdu:"یاد",meaning:"memory"}],roman:"Door tum yaad",english:"In distance, you remain remembered."}],poeticMeaning:"Small signs restore presence across separation."},
+  {poetUrdu:"ضیاء جالندھری",poetEnglish:"Zia Jalandhari",dateLabel:"1917–2010",lines:[{words:[{urdu:"چاندنی",meaning:"moonlight"},{urdu:"دروازے",meaning:"door"},{urdu:"پہ",meaning:"at"}],roman:"Chaandni darwaaze pe",english:"Moonlight waits at the door."},{words:[{urdu:"ایک",meaning:"one"},{urdu:"خواب",meaning:"dream"},{urdu:"سوج",meaning:"reflection"}],roman:"Ek khwaab soya",english:"One dream rests quietly."}],poeticMeaning:"Evening turns waiting into gentle possibility."},
+  {poetUrdu:"ضیاء جالندھری",poetEnglish:"Zia Jalandhari",dateLabel:"1917–2010",lines:[{words:[{urdu:"کل",meaning:"yesterday"},{urdu:"کا",meaning:"of"},{urdu:"درد",meaning:"pain"}],roman:"Kal ka dard",english:"Yesterday's pain."},{words:[{urdu:"آج",meaning:"today"},{urdu:"کی",meaning:"of"},{urdu:"حکایت",meaning:"story"}],roman:"Aaj ki hikayat",english:"Became today's story."}],poeticMeaning:"Memory turns pain into a story through which healing begins."},
+  {poetUrdu:"ضیاء جالندھری",poetEnglish:"Zia Jalandhari",dateLabel:"1917–2010",lines:[{words:[{urdu:"تنہائی",meaning:"loneliness"},{urdu:"ایک",meaning:"one"},{urdu:"دیپ",meaning:"lamp"}],roman:"Tanhaayi ek deep",english:"Loneliness is a lamp."},{words:[{urdu:"جو",meaning:"that"},{urdu:"اپنی",meaning:"its own"},{urdu:"روشنی",meaning:"light"}],roman:"Jo apni roshni",english:"That shines on its own."}],poeticMeaning:"Solitude can contain an independent inner light."}
 ]
