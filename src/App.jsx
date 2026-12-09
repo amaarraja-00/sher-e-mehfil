@@ -1,12 +1,13 @@
 import { useEffect, useRef, useState } from 'react'
-import { ChevronDown, RefreshCw, Sparkles } from 'lucide-react'
+import { ChevronDown, Library, RefreshCw, Sparkles, X } from 'lucide-react'
 import { shayaris } from './data/shayaris'
 
-function chooseInitialIndex(previousIndex = -1) {
-  if (shayaris.length < 2) return 0
+function randomIndex(pool, previousIndex = -1) {
+  if (!pool.length) return -1
+  if (pool.length === 1) return pool[0]
   let next
   do {
-    next = Math.floor(Math.random() * shayaris.length)
+    next = pool[Math.floor(Math.random() * pool.length)]
   } while (next === previousIndex)
   return next
 }
@@ -16,23 +17,39 @@ export default function App() {
   const [openEnglish, setOpenEnglish] = useState(false)
   const [openGlossary, setOpenGlossary] = useState(false)
   const [activeWord, setActiveWord] = useState(null)
+  const [libraryOpen, setLibraryOpen] = useState(false)
+  const [activePoet, setActivePoet] = useState(null)
   const wordRefs = useRef([])
   const shayari = shayaris[currentIndex]
+
+  const poetNames = [...new Set(shayaris.map((item) => item.poetEnglish))]
 
   useEffect(() => {
     wordRefs.current = []
   }, [currentIndex])
 
   const refresh = () => {
-    setCurrentIndex((previous) => chooseInitialIndex(previous))
+    const pool = activePoet
+      ? shayaris.map((item, index) => item.poetEnglish === activePoet ? index : -1).filter((index) => index !== -1)
+      : shayaris.map((_, index) => index)
+
+    setCurrentIndex(randomIndex(pool, currentIndex))
     setOpenEnglish(false)
     setOpenGlossary(false)
     setActiveWord(null)
   }
 
-  const closePanels = () => {
+  const selectPoet = (poetEnglish) => {
+    setActivePoet(poetEnglish)
+    const pool = poetEnglish
+      ? shayaris.map((item, index) => item.poetEnglish === poetEnglish ? index : -1).filter((index) => index !== -1)
+      : shayaris.map((_, index) => index)
+
+    setCurrentIndex(randomIndex(pool, currentIndex))
     setOpenEnglish(false)
     setOpenGlossary(false)
+    setActiveWord(null)
+    setLibraryOpen(false)
   }
 
   const toggleWord = (lineIndex, wordIndex, meaning) => {
@@ -46,13 +63,19 @@ export default function App() {
         <header className="card-header">
           <div className="brand-mark"><Sparkles size={14} strokeWidth={1.8} /></div>
           <p>Sher-e-Mehfil</p>
-          <span>روز شمارِ شعر</span>
+          <button className="library-button" onClick={() => setLibraryOpen(true)} aria-label="Open shayar library">
+            <Library size={14} />
+            <span>Library</span>
+          </button>
         </header>
+
+        {activePoet && <div className="active-poet-badge">Viewing: {activePoet}</div>}
 
         <article className="shayari-content">
           <div className="poet-heading">
             <h1>{shayari.poetUrdu}</h1>
             <p>{shayari.poetEnglish}</p>
+            {shayari.dateLabel && <span className="date-label">{shayari.dateLabel}</span>}
           </div>
 
           <div className="couplet">
@@ -72,7 +95,7 @@ export default function App() {
                     tabIndex="0"
                     onKeyDown={(event) => {
                       if (event.key === 'Enter' || event.key === ' ') {
-                        event.prevent.preventDefault()
+                        event.preventDefault()
                         toggleWord(lineIndex, wordIndex, word.meaning)
                       }
                     }}
@@ -85,10 +108,7 @@ export default function App() {
           </div>
 
           {activeWord && (
-            <div className="word-tooltip" role="tooltip" style={{
-              left: '50%',
-              top: '55%',
-            }}>{activeWord.meaning}</div>
+            <div className="word-tooltip" role="tooltip">{activeWord.meaning}</div>
           )}
 
           <div className="translations">
@@ -140,6 +160,48 @@ export default function App() {
           <RefreshCw size={16} />
           Refresh Shayari
         </button>
+
+        {libraryOpen && (
+          <div className="library-overlay" role="dialog" aria-modal="true" aria-label="Shayar Library">
+            <div className="library-panel">
+              <div className="library-header">
+                <div>
+                  <span className="library-kicker">SHAYAR COLLECTION</span>
+                  <h2>Library</h2>
+                </div>
+                <button className="library-close" onClick={() => setLibraryOpen(false)} aria-label="Close library">
+                  <X size={18} />
+                </button>
+              </div>
+
+              <button className="all-shayars-card" onClick={() => selectPoet(null)}>
+                <div className="all-shayars-icon"><Sparkles size={18} /></div>
+                <div>
+                  <strong>All Shayars</strong>
+                  <span>Random Mix · {shayaris.length} couplets</span>
+                </div>
+              </button>
+
+              <div className="poet-grid">
+                {poetNames.map((poetEnglish) => {
+                  const first = shayaris.find((item) => item.poetEnglish === poetEnglish)
+                  const count = shayaris.filter((item) => item.poetEnglish === poetEnglish).length
+                  return (
+                    <button
+                      className={`poet-card ${activePoet === poetEnglish ? 'selected' : ''}`}
+                      key={poetEnglish}
+                      onClick={() => selectPoet(poetEnglish)}
+                    >
+                      <h3 dir="rtl">{first.poetUrdu}</h3>
+                      <p>{poetEnglish}</p>
+                      <span>{count} couplets</span>
+                    </button>
+                  )
+                })}
+              </div>
+            </div>
+          </div>
+        )}
       </section>
     </main>
   )
